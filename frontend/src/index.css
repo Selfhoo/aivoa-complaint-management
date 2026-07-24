@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Inter", system-ui, sans-serif;
+  }
+  body {
+    @apply bg-paper text-ink antialiased;
+  }
+  ::selection {
+    @apply bg-primary-soft text-primary-dark;
+  }
+}
+
+@layer components {
+  /* Eyebrow-style section label, e.g. "1. ORIGIN & CUSTOMER DETAILS" */
+  .section-label {
+    @apply flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-muted;
+  }
+
+  /* The small square tick used at each numbered section and as a list
+     marker for AI-generated findings - the project's one recurring visual
+     motif, standing in for "traceability" (tracing a complaint back
+     through manufacturing), which is literally what this system is for. */
+  .trace-tick {
+    @apply relative flex h-5 w-5 flex-none items-center justify-center;
+  }
+  .trace-tick::before {
+    content: "";
+    @apply h-2 w-2 rotate-45 border border-primary bg-primary-soft;
+  }
+
+  /* Vertical rail connecting numbered sections down the intake form */
+  .trace-rail {
+    @apply relative border-l-2 border-line pl-6;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-[13px] font-medium text-ink;
+  }
+
+  .field-input {
+    @apply w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm text-ink placeholder:text-muted/70 transition-colors focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary-soft;
+  }
+
+  .field-input.ai-filled {
+    @apply border-primary/40 bg-primary-soft/40;
+  }
+
+  .card {
+    @apply rounded-xl2 border border-line bg-surface shadow-card;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-primary-dark disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-surface px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-paper disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .mono-code {
+    @apply font-mono text-[13px] tracking-tight;
+  }
+}
