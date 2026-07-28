@@ -2,7 +2,7 @@
 Thin wrapper around langchain_groq.ChatGroq.
 
 Two model "sizes" are exposed, matching the assessment brief:
-  - get_fast_llm()      -> GROQ_MODEL_FAST      (gemma2-9b-it by default)
+  - get_fast_llm()      -> GROQ_MODEL_FAST      (llama-3.1-8b-instant by default)
       used for extraction, completeness checks, summaries: short,
       structured, latency-sensitive calls.
   - get_reasoning_llm()  -> GROQ_MODEL_REASONING (llama-3.3-70b-versatile)

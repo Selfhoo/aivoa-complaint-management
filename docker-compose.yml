@@ -20,7 +20,7 @@ services:
     environment:
       DATABASE_URL: postgresql+psycopg2://aivoa:aivoa_password@db:5432/complaint_management
       GROQ_API_KEY: ${GROQ_API_KEY:-}
-      GROQ_MODEL_FAST: ${GROQ_MODEL_FAST:-gemma2-9b-it}
+      GROQ_MODEL_FAST: ${GROQ_MODEL_FAST:-llama-3.1-8b-instant}
       GROQ_MODEL_REASONING: ${GROQ_MODEL_REASONING:-llama-3.3-70b-versatile}
       CORS_ORIGINS: http://localhost:5173
     ports:

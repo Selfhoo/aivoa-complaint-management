@@ -44,9 +44,9 @@ Bonus AI features (all six from the brief, each a LangGraph node backed by Groq)
 
 ## A note on the Groq models
 
-The brief specifies `gemma2-9b-it` and `llama-3.3-70b-versatile`. While building
+The brief specifies `llama-3.1-8b-instant` and `llama-3.1-8b-instant`. While building
 this, I checked Groq's current model status and found **both models have since
-been deprecated by Groq** (`gemma2-9b-it` in August 2025, `llama-3.3-70b-versatile`
+been deprecated by Groq** (`llama-3.1-8b-instant` in August 2025, `llama-3.3-70b-versatile`
 announced June 17, 2026), with a shutdown window around August 2026. Depending on
 exactly when you run this, they may already be returning a "model decommissioned"
 error.
@@ -211,7 +211,7 @@ work with whatever model is configured.
 
 ## Key design decisions
 
-- **Two model sizes, matching the brief**: `gemma2-9b-it`-class model for
+- **Two model sizes, matching the brief**: `llama-3.1-8b-instant`-class model for
   short/structured calls (extraction, completeness, summary), `llama-3.3-70b-versatile`-class
   for calls that benefit from more reasoning (risk classification, root cause,
   CAPA).

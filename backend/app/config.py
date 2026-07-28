@@ -4,7 +4,7 @@ Application configuration.
 Everything here is read from environment variables (see .env.example).
 The Groq model names are intentionally configurable rather than hard-coded:
 at the time this was written, Groq had already announced the deprecation of
-both models named in the assessment brief (gemma2-9b-it and
+both models named in the assessment brief (llama-3.1-8b-instant and
 llama-3.3-70b-versatile) - see the README "A note on the Groq models" section
 for details and the swap-in alternatives. Keeping them as env vars means a
 model swap is a one-line config change, not a code change.
@@ -28,7 +28,7 @@ class Settings(BaseSettings):
     GROQ_API_KEY: str = ""
     # "Fast" model: used for extraction, completeness checks, summaries -
     # short, structured, low-latency calls.
-    GROQ_MODEL_FAST: str = "gemma2-9b-it"
+    GROQ_MODEL_FAST: str = "llama-3.1-8b-instant"
     # "Reasoning" model: used for risk classification, root cause and CAPA
     # recommendation - tasks that benefit from a larger model.
     GROQ_MODEL_REASONING: str = "llama-3.3-70b-versatile"
