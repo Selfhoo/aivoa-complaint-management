@@ -255,17 +255,3 @@ building this - see "Possible extensions" below.
 - DB schema uses `Base.metadata.create_all` rather than Alembic migrations -
   fine here, not for production.
 
-## Suggested demo video outline
-
-(For the 10-15 minute submission video.)
-
-1. Frontend workflow: paste/upload a sample complaint → watch fields populate →
-   review completeness/severity → save → view on dashboard.
-2. Run AI Analysis on a saved complaint, walk through each of the four result
-   panels.
-3. Ask the assistant a couple of questions about the open complaint.
-4. Code walkthrough: `app/agents/graph.py` and `app/agents/chat_graph.py` -
-   explain the conditional edge and the checkpointer.
-5. One node function end-to-end (e.g. `classify_risk`) - prompt, JSON parsing,
-   enum normalization.
-6. Mention the Groq model deprecation and how the config handles it.
